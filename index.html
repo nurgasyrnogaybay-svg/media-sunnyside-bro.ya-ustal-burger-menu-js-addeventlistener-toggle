@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: black;
+      }
+      .cont {
+        width: 900px;
+        height: 2850px;
+        background-color: white;
+        align-items: center;
+        justify-content: start;
+        display: flex;
+        flex-direction: column;
+      }
+      .top {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        width: 900px;
+      }
+      .im {
+        position: relative;
+        width: 100%;
+      }
+      .terow {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 900px;
+      }
+      .toptext {
+        display: flex;
+        flex-direction: row;
+        gap: 5px;
+        align-items: center;
+        justify-content: center;
+        color: white;
+      }
+      button {
+        display: none;
+      }
+      .mainh1 {
+        margin-top: 50px;
+      }
+      .middle {
+        height: 50%;
+        display: flex;
+        flex-direction: column;
+      }
+      .row {
+        height: 33.33%;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+      }
+      .rt {
+        padding: 60px;
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        width: 50%;
+        height: 100%;
+        font-size: 15px;
+        gap: 10px;
+        margin-top: 50px;
+      }
+      .imba {
+        width: 50%;
+        height: 100%;
+      }
+      .bro {
+        background-image: url("images/desktop/image-graphic-design.jpg");
+        background-size: cover;
+        background-position: center;
+        text-align: center;
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        padding-bottom: 20px;
+      }
+      .bro2 {
+        background-image: url("images/desktop/image-photography.jpg");
+        background-size: cover;
+        background-position: center;
+        text-align: center;
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        padding-bottom: 20px;
+      }
+
+      .bottom {
+        height: 50%;
+      }
+      .ws {
+        height: 400px;
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        align-items: center;
+        justify-content: center;
+      }
+      .rrow {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      .col {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+      }
+      .ava {
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+      }
+      .raz {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+      }
+      .r1 {
+        width: 25%;
+        height: 350px;
+      }
+      .end {
+        height: 300px;
+        background-color: rgb(7, 163, 111);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: start;
+        padding: 40px;
+        gap: 90px;
+      }
+      .uni {
+        height: 60px;
+        width: 200px;
+      }
+      .rew {
+        display: flex;
+        flex-direction: row;
+        color: aquamarine;
+        justify-content: space-between;
+        gap: 90px;
+      }
+      .logos {
+        display: flex;
+        flex-direction: row;
+        color: aquamarine;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      @media screen and (max-width: 850px) {
+        .toptext {
+          display: none;
+          flex-direction: column;
+          position: absolute;
+          top: 80px;
+          background-color: black;
+          width: 20%;
+          right: 5px;
+          padding: 20px;
+        }
+        button {
+          display: flex;
+        }
+        .toptext {
+          display: flex;
+          flex-direction: column;
+        }
+        .active {
+          display: flex;
+        }
+        .hidden {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="cont">
+      <img class="im" src="images/desktop/image-header.jpg" alt="" />
+      <div class="top">
+        <div class="terow">
+          <img style="margin-left: 20px" src="images/logo.svg" alt="" />
+          <div class="toptext">
+            <p>about</p>
+            <p>services</p>
+            <p>Projects</p>
+            <p
+              style="
+                border-radius: 20px;
+                background-color: white;
+                width: 100px;
+                height: 40px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                color: black;
+              "
+            >
+              CONTACT
+            </p>
+          </div>
+          <button class="menu active">
+            <img
+              style="width: 50px; height: 50px"
+              src="images/mobile/menu.png"
+              alt=""
+            />
+          </button>
+        </div>
+        <h1 class="mainh1">WE ARE CREATIVES</h1>
+        <img src="images/icon-arrow-down.svg" alt="" />
+      </div>
+      <div class="middle">
+        <div class="row">
+          <div class="rt">
+            <strong style="font-size: 30px"
+              >Transform your <br />
+              brand</strong
+            >
+            <span style="font-size: 15px"
+              >We are a full-service creative agency specializing in <br />
+              helping brands grow fast. Engage your clients through <br />
+              compelling visuals that do most of the marketing for you.</span
+            >
+            <a href=""><h4>LEARN MORE</h4></a>
+          </div>
+          <img class="imba" src="images/desktop/image-stand-out.jpg" alt="" />
+        </div>
+        <div class="row">
+          <img class="imba" src="images/desktop/image-transform.jpg" alt="" />
+          <div class="rt">
+            <strong style="font-size: 30px"
+              >Transform your <br />
+              brand</strong
+            >
+            <span style="font-size: 15px"
+              >We are a full-service creative agency specializing in <br />
+              helping brands grow fast. Engage your clients through <br />
+              compelling visuals that do most of the marketing for you.</span
+            >
+            <a href=""><h4>LEARN MORE</h4></a>
+          </div>
+        </div>
+        <div class="row">
+          <div class="bro">
+            <h1>Grapn design</h1>
+            <span
+              >oiaurefir lauierb luiabegr <br />akuyrefaieu aliurbf alihrb
+              <br />uayrefaiyrefv</span
+            >
+          </div>
+          <div class="bro2">
+            <h1>Grapn design</h1>
+            <span
+              >oiaurefir lauierb luiabegr <br />akuyrefaieu aliurbf alihrb
+              <br />uayrefaiyrefv</span
+            >
+          </div>
+        </div>
+      </div>
+      <div class="bottom">
+        <div class="ws">
+          <h2 style="color: rgb(231, 231, 182)">CLIENT TETIMINALS</h2>
+          <div class="rrow">
+            <div class="col">
+              <img class="ava" src="images/image-emily.jpg" alt="" />
+              <p>
+                ;kjbva;iubraljirkuyg <br />
+                amhvbau bqiyegLIY <br />
+                ahbfibvFLUBEVW kjsbv
+              </p>
+              <h2><b>a;oejr</b></h2>
+              <span>a;iorenavb</span>
+            </div>
+            <div class="col">
+              <img class="ava" src="images/image-emily.jpg" alt="" />
+              <p>
+                ;kjbva;iubraljirkuyg <br />
+                amhvbau bqiyegLIY <br />
+                ahbfibvFLUBEVW kjsbv
+              </p>
+              <h2><b>a;oejr</b></h2>
+              <span>a;iorenavb</span>
+            </div>
+            <div class="col">
+              <img class="ava" src="images/image-emily.jpg" alt="" />
+              <p>
+                ;kjbva;iubraljirkuyg <br />
+                amhvbau bqiyegLIY <br />
+                ahbfibvFLUBEVW kjsbv
+              </p>
+              <h2><b>a;oejr</b></h2>
+              <span>a;iorenavb</span>
+            </div>
+          </div>
+        </div>
+        <div class="raz">
+          <img
+            class="r1"
+            src="images/desktop/image-gallery-milkbottles.jpg"
+            alt=""
+          />
+          <img
+            class="r1"
+            src="images/desktop/image-gallery-orange.jpg"
+            alt=""
+          />
+          <img class="r1" src="images/desktop/image-gallery-cone.jpg" alt="" />
+          <img
+            class="r1"
+            src="images/desktop/image-gallery-sugarcubes.jpg"
+            alt=""
+          />
+        </div>
+        <div class="end">
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+            "
+            class="ob"
+          >
+            <img class="uni" src="images/logo.svg" alt="" />
+            <div class="rew">
+              <p>about</p>
+              <p>services</p>
+              <p>Projects</p>
+            </div>
+          </div>
+          <div class="logos">
+            <img class="li" src="images/icon-facebook.svg" alt="" />
+            <img class="li" src="images/icon-instagram.svg" alt="" />
+            <img class="li" src="images/icon-twitter.svg" alt="" />
+            <img class="li" src="images/icon-pinterest.svg" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      const menu = document.querySelector(".menu");
+      const toptext = document.querySelector(".toptext");
+      menu.addEventListener("click", function () {
+        toptext.classList.toggle("hidden");
+      });
+      if (window.innerWidth <= 750) {
+        toptext.classList.toggle("hidden");
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,422 @@
+Meirzhan:
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunnnyside</title>
+    <style>
+      body {
+        width: 100%;
+        height: 100%;
+      }
+      .facebook {
+        margin-bottom: 10px;
+      }
+      .instagram {
+        margin-bottom: 10px;
+      }
+      .twitter {
+        margin-bottom: 10px;
+      }
+      .pinterest {
+        margin-bottom: 10px;
+      }
+      .end {
+        background-color: rgb(153, 225, 203);
+        width: 1200px;
+        height: 250px;
+      }
+      .socialmedias {
+        margin-left: 520px;
+        margin-right: 520px;
+        margin-top: -35px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .sun {
+        display: flex;
+        height: 100px;
+        justify-content: center;
+        align-items: center;
+        font-size: 22px;
+        margin-top: 0px;
+      }
+      .abou {
+        margin-left: 500px;
+      }
+      .proj {
+        margin-right: 500px;
+      }
+      .tabs {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        font-size: 15px;
+        margin-top: -60px;
+        margin-bottom: 100px;
+        justify-content: space-between;
+        background-color: rgb(153, 225, 203);
+        opacity: 70%;
+      }
+      .images {
+        display: flex;
+        flex-direction: row;
+      }
+      .milk {
+        width: 300px;
+      }
+      .orang {
+        width: 300px;
+      }
+      .pin {
+        width: 300px;
+      }
+      .sugar {
+        width: 300px;
+      }
+      .emilyr {
+        margin-left: 145px;
+        margin-top: 9px;
+        margin-bottom: 80px;
+        width: 100%;
+        font-size: 15px;
+        opacity: 30%;
+      }
+      .thomass {
+        margin-left: 120px;
+        margin-top: 9px;
+        margin-bottom: 80px;
+        width: 100%;
+        font-size: 15px;
+        opacity: 30%;
+      }
+      .jennief {
+        margin-left: 150px;
+        margin-top: 9px;
+        margin-bottom: 80px;
+        width: 100%;
+        font-size: 15px;
+        opacity: 30%;
+      }
+      .clients-info {
+        display: flex;
+        flex-direction: row;
+        margin-top: -200px;
+        justify-content: space-between;
+      }
+      .clients_name {
+        display: flex;
+        flex-direction: row;
+        margin: 180px;
+        margin-top: -80px;
+        justify-content: space-between;
+      }
+      .contact {
+        margin-left: 39px;
+        margin-top: 13px;
+        width: 90px;
+        height: 35px;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        background-color: rgba(255, 255, 255, 0.355);
+      }
+      .egg {
+        width: 600px;
+        height: 600px;
+      }
+      .orange,
+      .cherry {
+        width: 600px;
+        margin-top: -3.7px;
+      }
+      .onlyimg {
+        display: flex;
+        flex-direction: row;
+      }
+      .maintext {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        letter-spacing: 5px;
+        opacity: 50%;
+        margin-top: -75px;
+      }
+      .bowl {
+        width: 600px;
+        height: 600px;
+      }
+      .projects {
+        margin-left: 60px;
+      }
+      .onlytwo {
+        color: black;
+        display: flex;
+        flex-direction: row;
+        margin-top: -190px;
+        margin-bottom: 200px;
+      }
+      .info_text {
+        display: flex;
+        flex-direction: row;
+        font-size: 14px;
+        margin: 80px;
+        margin-top: 30px;
+        justify-content: space-between;
+        text-align: center;
+      }
+      .graph {
+        margin-left: 120px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .phgr {
+        margin-left: 300px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .grea {
+        margin-top: 5px;
+      }
+      .incr {
+        margin-top: 5px;
+      }
+      .about {
+        margin-left: 500px;
+        margin-right: 60px;
+      }
+      .emily {
+        border-radius: 100px;
+        width: 50px;
+        margin-left: -5px;
+      }
+      .thomas {
+        border-radius: 100px;
+        width: 50px;
+        margin-left: 345px;
+      }
+      .jennie {
+        border-radius: 100px;
+        width: 50px;
+        margin-left: 350px;
+      }
+      .avatar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 90px;
+      }
+      .arrow {
+        width: 30px;
+        height: 80px;
+        margin-left: 585px;
+        margin-top: 73px;
+      }
+      .sunny {
+        margin-left: -178px;
+        margin-right: 140px;
+      }
+      .top {
+        color: white;
+        display: flex;
+        flex-direction: row;
+        margin-top: -385px;
+        margin-left: 199.5px;
+      }
+      .info {
+        margin-top: 599px;
+        display: flex;
+        flex-direction: row;
+      }
+      .use {
+        margin-top: -3.5px;
+        display: flex;
+        flex-direction: row;
+      }
+      .wthphoto {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 600px;
+      }
+      .wefull {
+        margin-left: 25px;
+        margin-top: 20px;
+      }
+      .weful {
+        margin-right: 50px;
+        margin-top: 20px;
+      }
+      .learn {
+        border-bottom: 4px solid yellow;
+        margin-left: -200px;
+        margin-top: -10px;
+      }
+      .more {
+        border-bottom: 4px solid yellow;
+        margin-right: 310px;
+        margin-top: -10px;
+      }
+      .wthtphoto {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 600px;
+      }
+      .orangewallp {
+        width: 100%;
+        height: 100%;
+      }
+      .weare {
+        color: white;
+        margin-top: -500px;
+        letter-spacing: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <link rel="icon" type="image/png" href="svastika.png" />
+  <body>
+    <div class="container">
+      <div class="start">
+        <div class="text">
+          <img class="orangewallp" src="images/desktop/image-header.jpg" />
+          <h1 class="weare">WE ARE CREATIVES</h1>
+          <img class="arrow" src="images/icon-arrow-down.svg" />
+        </div>
+        <div class="top">
+          <h3 class="sunny">sunnyside</h3>
+          <h3 class="about">About</h3>
+          <h3 class="servicces">Services</h3>
+          <h3 class="projects">Projects</h3>
+          <h3 class="contact">Contact</h3>
+        </div>
+      </div>
+      <div class="info">
+        <div class="wthtphoto">
+          <h1>Transform your brand</h1>
+          <h4 class="wefull">
+            We are a full-service creative agency specializing <br />
+            in helping brands grow fast. Engage your clients <br />
+            through compelling visuals that do most of <br />
+            the marketing for you
+          </h4>
+          <h4 class="learn">LEARN MORE</h4>
+        </div>
+        <div class="eggg">
+          <img class="egg" src="images/desktop/image-transform.jpg" />
+        </div>
+      </div>
+      <div class="use">
+        <div class="bowll">
+          <img class="bowl" src="images/desktop/image-stand-out.jpg" />
+        </div>
+        <div class="wthphoto">
+          <h1>Stand out to the right audience</h1>
+          <h4 class="weful">
+            Using a collaborative formula of designers, researches, <br />
+            photographers, videographers, and copywriters, we'll <br />
+            build and extend your brand in digital places
+          </h4>
+          <h4 class="more">LEARN MORE</h4>
+        </div>
+      </div>
+      <div class="social">
+        <div class="onlyimg">
+          <img class="cherry" src="images/desktop/image-graphic-design.jpg" />
+          <img class="orange" src="images/desktop/image-photography.jpg" />
+        </div>
+        <div class="onlytwo">
+          <div class="graph">
+            <h3>Graphic Design</h3>
+            <h4 class="grea">
+              Great design makes you memorable. We deliver <br />
+              artwork that underscores your brand message <br />
+              and captures potential clients' attention.
+            </h4>
+          </div>
+          <div class="phgr">
+            <h3>Photography</h3>
+            <h4 class="incr">
+              Increase your credibillity by getting the most <br />
+              stunning high-quality photos that improve your <br />
+              business image.
+            </h4>
+          </div>
+        </div>
+      </div>
+      <div class="clients">
+        <h3 class="maintext">CLIENT TESTIMONIALS</h3>
+        <div class="avatar">
+          <img class="emily" src="images/image-emily.jpg" />
+          <img class="thomas" src="images/image-thomas.jpg" />
+          <img class="jennie" src="images/image-jennie.jpg" />
+        </div>
+        <div class="info_text">
+          <h4>
+            We put trust in Sunnyslide and they <br />
+            delivered, making sure our needs were met <br />
+            and deadlines were always hit.
+          </h4>
+          <h4>
+            Sunnyslide's enthusiasm coupled with their <br />
+            keen interest in our brand's success made it <br />
+            a satisfying and enjoyable experience.
+          </h4>
+          <h4>
+            Incredible end result! Our sales increased <br />
+            over 400% when we worked with Sunnyslide. <br />
+            Highly recommended!
+          </h4>
+        </div>
+        <div class="clients_name">
+          <h4>Emily R.</h4>
+          <h4>Thomas S.</h4>
+          <h4>Jennie.F</h4>
+        </div>
+        <div class="clients-info">
+          <h4 class="emilyr">Marketing Director</h4>
+          <h4 class="thomass">Chief Operating Officer</h4>
+          <h4 class="jennief">Business Owner</h4>
+        </div>
+      </div>
+      <div class="images">
+        <img class="milk" src="images/desktop/image-gallery-milkbottles.jpg" />
+        <img class="orang" src="images/desktop/image-gallery-orange.jpg" />
+        <img class="pin" src="images/desktop/image-gallery-cone.jpg" />
+        <img class="sugar" src="images/desktop/image-gallery-sugarcubes.jpg" />
+      </div>
+      <div class="end">
+        <div class="maintextoftheend">
+          <h3 class="sun">sunnyside</h3>
+        </div>
+        <div class="tabs">
+          <h4 class="abou">About</h4>
+          <h4 class="serv">Services</h4>
+          <h4 class="proj">Projects</h4>
+        </div>
+        <div class="socialmedias">
+          <img class="facebook" src="images/icon-facebook.svg" />
+          <img class="instagram" src="images/icon-instagram.svg" />
+          <img class="twitter" src="images/icon-twitter.svg" />
+          <img class="pinterest" src="images/icon-pinterest.svg" />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
